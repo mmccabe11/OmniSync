@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "DM Serif Display", serif;
+
+  --color-brand-dark: #1A202C;
+  --color-brand-light: #F7FAFC;
+  --color-brand-red: #FF6B6B;
+  --color-brand-yellow: #FFD93D;
+  --color-brand-green: #6BFFB3;
+  --color-brand-blue: #6B9BFF;
+  --color-brand-purple: #B36BFF;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-brand-light text-brand-dark;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
